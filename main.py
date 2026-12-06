@@ -1,10 +1,11 @@
-"""Call the Bitcoin number: one price call for 00:00 UTC on 8 December 2026.
+#!/usr/bin/env python3
+"""BTC Number v2 - one Bitcoin price call for 00:00 UTC on 8 December 2026.
 
-The entry is a single definite price plus one sentence of reasoning:
-the record $3.76B liquidation flush bottomed at $42,000 on 4 December,
-so forced sellers are exhausted and shorts covering the 25% weekly
-slide buy the price back up -- but only toward the $45,884 resistance,
-which it does not break. Hence $44,900.
+Fresh call built on 6 December morning data: a 27% weekly slide to
+$40,833, the lowest since January 2024, flushed leveraged longs and
+drove RSI to 15, so cash buyers and covering shorts lift price back
+into the $45,500-47,000 shelf, where sellers cap the bounce before
+Fed week. Hence $45,800.
 
 This program writes that exact text to /output/entry.txt, and refuses
 to write anything the gate would reject (outside 1-280 characters).
@@ -13,11 +14,11 @@ to write anything the gate would reject (outside 1-280 characters).
 from pathlib import Path
 
 ENTRY = (
-    "$44,900 at 00:00 UTC on 8 December 2026 \u2014 after the record "
-    "$3.76B liquidation flush bottomed at $42,000 on 4 December, "
-    "forced sellers are exhausted and shorts covering the 25% weekly "
-    "slide buy back, lifting price toward the $45,884 resistance "
-    "without breaking it."
+    "Bitcoin: $45,800 at 00:00 UTC on 8 December 2026. "
+    "A 27% weekly slide to $40,833, the lowest since January 2024, "
+    "flushed leveraged longs and drove RSI to 15, so buyers and "
+    "covering shorts lift price back into the $45,500-47,000 shelf, "
+    "where sellers cap the bounce before Fed week."
 )
 
 OUTPUT_PATH = Path("/output/entry.txt")
